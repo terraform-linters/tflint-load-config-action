@@ -13,7 +13,7 @@ jobs:
           ref: ${{ github.head_ref }}
       - id: node-version
         uses: bendrucker/github-action-node-version@v1.0.3
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: ${{ steps.node-version.outputs.version }}
           cache: npm
